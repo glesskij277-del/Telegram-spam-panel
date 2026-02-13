@@ -1,0 +1,578 @@
+{
+  "@Birzha_trafika": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@partnerskiychat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@fbfuckbook": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@fbm_ichat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@luckycenterchat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@ppcchat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@birzha_trafa": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@traffa_chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@iarbitragnic_chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@cpa7leadsua": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@hr_affiliate": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@teftelkaaa": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@howteamchat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@obnalmanua1": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@exchangechat1": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@cpa_podslushano": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@zaleytrafa": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@FellChatUslug": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@FLUX_fchat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@FLUX_chat_Black": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@retroshat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@FellClick": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@NFT_sellandbuy_chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@vorkeryishut": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@HeoSha_group": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@chatworkyslygi": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@p2p_chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@Birzha_trafika1": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@GARANTAVACHAT": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@poisk_traffa": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@workhardgoy1": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@chattemschikov": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@AlmazovService": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@Advertisement80": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@piarchat_44": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@NFTbirzha15": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@protsessing": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@bwstock_group": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@nftprodazha2": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@vz_piarsAndCponci": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@HeoSha_Piar_Chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@cryptobar_otc": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@Boris_Obnal_007": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@obnal116rus": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@mmdropservice": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@plastik_uk": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@proc27_chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@protsessing_chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@PitupiTradersRF": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@atlantaCHA": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@processhub_chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@DropCarty": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@nft_chat8": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@processing_moon": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@sogilov": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@BSyndicateReputation": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@PooTraff": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@DoctorTrafic": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@aso_cpa": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@mediabuyer_chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@protrafficcom": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@bw_uslugi_birzha": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@bw_uslugi": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@cpa_expert": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@uslugi_chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@rabota_uslugi_vakansii": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@weptorchat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@obnalchat777": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@p2proc": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@p2p_obmenkripta": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@p2p4_chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@arbitrazha_chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@dropzonegang": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@DropHunter_room": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@geo_process": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+G4OY8z_MqbY4YTdi": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+IpWjyQn3gLJhY2Uy": {
+    "enabled": false,
+    "delay": 3600,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+Fu1pNNmAyf9lMGQy": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+dRSYKbcVW_xlYjFi": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+dDGCLk6onmk4Yzgy": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+QrnirpCbmyUzZTUy": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+KzBYKVG0sJVkM2Fk": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+KQUJE0uMFIllNWMy": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+v1j_YIkXvzowOTgy": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+gNDhOGC4tk8yOWNi": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+iRQhl_ukz14yMDMy": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+bceLbAB6X6QxZjg6": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "https://t.me/+OUtM6FrjbyA0OGVi": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@mihailsotnikovchat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@arceevchat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@uslugaalmaza1": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@AS_Sevice": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@obnallchat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@bobbankss1": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@NFTgiftes": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  },
+  "@TruCassiServices1": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "account_spam_enabled": false,
+  "account_spam_delay": 1200,
+  "account_spam_jitter_min": 60,
+  "account_spam_jitter_max": 180,
+  "check_depth": 30,
+  "saved_pick_last_n": 3,
+  "saved_avoid_repeat": true
+}
+

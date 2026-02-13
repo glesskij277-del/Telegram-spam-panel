@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+# Telethon sessions (DO NOT COMMIT)
+*.session
+*.session-journal
+session.session*
+tj.session.*
+
+# Local configs (DO NOT COMMIT)
+chats.json
+global_config.json
+private_config.json
+.env
+

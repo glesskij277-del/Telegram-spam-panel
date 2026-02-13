@@ -1,0 +1,9 @@
+{
+  "@example_chat": {
+    "enabled": false,
+    "delay": 1200,
+    "jitter_min": 60,
+    "jitter_max": 180
+  }
+}
+

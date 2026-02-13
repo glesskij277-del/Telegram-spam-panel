@@ -1,0 +1,9 @@
+{
+  "api_id": 123456,
+  "api_hash": "YOUR_API_HASH",
+  "bot_token": "123456:ABCDEF...",
+  "phone": "+79991234567",
+  "admin_id": 123456789,
+  "session_file": "session"
+}
+
